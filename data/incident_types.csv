@@ -1,0 +1,7 @@
+incident_type_id,incident_type_name
+IT01,Technical failure
+IT02,Traffic obstruction
+IT03,Passenger incident
+IT04,Infrastructure issue
+IT05,Weather
+IT06,Other
